@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeChef Connect - Order Delicious Homemade Food</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-utensils"></i> HomeChef Connect
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-it-works">How It Works</a>
+                    </li>
+                    <li class="nav-item" id="userNavItem" style="display: none;">
+                        <a class="nav-link" href="food-listing.html">Browse Food</a>
+                    </li>
+                    <li class="nav-item" id="userOrdersNav" style="display: none;">
+                        <a class="nav-link" href="order-history.html">
+                            <i class="fas fa-history"></i> My Orders
+                        </a>
+                    </li>
+                    <li class="nav-item" id="chefNavItem" style="display: none;">
+                        <a class="nav-link" href="dashboard.html">
+                            <i class="fas fa-chart-line"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item" id="adminNavItem" style="display: none;">
+                        <a class="nav-link" href="admin-dashboard.html">
+                            <i class="fas fa-shield"></i> Admin Panel
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-danger ms-2" id="logoutBtn" style="display: none;">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </button>
+                        <a class="btn btn-sm btn-primary ms-2" id="loginBtn" href="login.html" style="display: none;">
+                            <i class="fas fa-sign-in-alt"></i> Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Background -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="container h-100 d-flex align-items-center">
+                <div class="row w-100 align-items-center">
+                    <div class="col-lg-6 fadeInLeft">
+                        <h1 class="display-3 fw-bold text-white mb-4">
+                            Taste Authentic <span class="gradient-text">Homemade Food</span>
+                        </h1>
+                        <p class="lead text-white-75 mb-4">
+                            Connect with passionate home chefs and enjoy delicious, freshly prepared meals delivered to your doorstep.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="food-listing.html" class="btn btn-light btn-lg rounded-pill px-5 shadow">
+                                <i class="fas fa-search"></i> Browse Food
+                            </a>
+                            <a href="register.html" class="btn btn-outline-light btn-lg rounded-pill px-5 shadow">
+                                <i class="fas fa-user-plus"></i> Join Now
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 fadeInRight position-relative">
+                        <div class="hero-image-wrapper">
+                            <div class="floating-card card-1">
+                                <i class="fas fa-pizza-slice"></i>
+                            </div>
+                            <div class="floating-card card-2">
+                                <i class="fas fa-cookie"></i>
+                            </div>
+                            <div class="floating-card card-3">
+                                <i class="fas fa-apple-alt"></i>
+                            </div>
+                            <svg class="hero-illustration" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="200" cy="200" r="180" fill="#ff6b6b" opacity="0.1"/>
+                                <circle cx="200" cy="200" r="150" fill="#4ecdc4" opacity="0.1"/>
+                                <circle cx="200" cy="200" r="120" fill="#ffd93d" opacity="0.1"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,50 Q300,0 600,50 T1200,50 L1200,120 L0,120 Z" fill="white"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="stat-card p-4">
+                        <i class="fas fa-users stat-icon"></i>
+                        <h3 class="stat-number mt-3" data-count="5000">0</h3>
+                        <p class="stat-label">Active Users</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="stat-card p-4">
+                        <i class="fas fa-chef-hat stat-icon"></i>
+                        <h3 class="stat-number mt-3" data-count="500">0</h3>
+                        <p class="stat-label">Home Chefs</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="stat-card p-4">
+                        <i class="fas fa-shopping-bag stat-icon"></i>
+                        <h3 class="stat-number mt-3" data-count="25000">0</h3>
+                        <p class="stat-label">Orders Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features py-5" id="features">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Why Choose HomeChef Connect?</h2>
+                <p class="lead text-muted">Experience the best of homemade food with our unique features</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card h-100 rounded-3 p-4 text-center shadow-sm">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h5 class="mb-3 fw-bold">Homemade Quality</h5>
+                        <p class="text-muted">Enjoy authentic homemade food prepared with love and care by passionate home chefs</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card h-100 rounded-3 p-4 text-center shadow-sm">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h5 class="mb-3 fw-bold">Support Local Talent</h5>
+                        <p class="text-muted">Directly support local talent and discover hidden culinary gems in your neighborhood</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card h-100 rounded-3 p-4 text-center shadow-sm">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h5 class="mb-3 fw-bold">Quick Delivery</h5>
+                        <p class="text-muted">Fresh food delivered to your doorstep in record time, straight from the kitchen</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card h-100 rounded-3 p-4 text-center shadow-sm">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h5 class="mb-3 fw-bold">Secure & Safe</h5>
+                        <p class="text-muted">Verified chefs and secure transactions ensure your trust and safety</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card h-100 rounded-3 p-4 text-center shadow-sm">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h5 class="mb-3 fw-bold">Ratings & Reviews</h5>
+                        <p class="text-muted">Transparent ratings and reviews help you choose the best chefs and food items</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card h-100 rounded-3 p-4 text-center shadow-sm">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <h5 class="mb-3 fw-bold">Special Requests</h5>
+                        <p class="text-muted">Add special instructions for your orders - dietary preferences, allergies, etc.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works py-5 bg-light" id="how-it-works">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">How It Works</h2>
+                <p class="lead text-muted">Simple steps to get delicious homemade food</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="how-it-works-card text-center">
+                        <div class="step-number">1</div>
+                        <i class="fas fa-user-plus step-icon"></i>
+                        <h5 class="mt-3 fw-bold">Create Account</h5>
+                        <p class="text-muted">Sign up as a customer in just a few minutes</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="how-it-works-card text-center">
+                        <div class="step-number">2</div>
+                        <i class="fas fa-search step-icon"></i>
+                        <h5 class="mt-3 fw-bold">Browse Food</h5>
+                        <p class="text-muted">Explore delicious items from local chefs</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="how-it-works-card text-center">
+                        <div class="step-number">3</div>
+                        <i class="fas fa-shopping-cart step-icon"></i>
+                        <h5 class="mt-3 fw-bold">Place Order</h5>
+                        <p class="text-muted">Add items to cart and checkout securely</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="how-it-works-card text-center">
+                        <div class="step-number">4</div>
+                        <i class="fas fa-truck step-icon"></i>
+                        <h5 class="mt-3 fw-bold">Enjoy Food</h5>
+                        <p class="text-muted">Receive fresh food at your doorstep</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-6">
+                    <h4 class="fw-bold mb-4">For Customers</h4>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle text-success"></i> Browse food by category</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Read chef reviews and ratings</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Track orders in real-time</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Save favorite chefs</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <h4 class="fw-bold mb-4">For Home Chefs</h4>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle text-success"></i> Create your own menu</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Manage orders easily</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Get customer reviews</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Earn money doing what you love</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="cta-card bg-primary text-white p-5 rounded-4 h-100">
+                        <i class="fas fa-spoon fa-3x mb-3"></i>
+                        <h3 class="mb-3">Hungry?</h3>
+                        <p class="mb-4">Discover amazing homemade food from local chefs near you</p>
+                        <a href="food-listing.html" class="btn btn-light rounded-pill px-4">
+                            <i class="fas fa-arrow-right"></i> Browse Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="cta-card bg-success text-white p-5 rounded-4 h-100">
+                        <i class="fas fa-chef-hat fa-3x mb-3"></i>
+                        <h3 class="mb-3">A Chef?</h3>
+                        <p class="mb-4">Start selling your delicious homemade food and earn money</p>
+                        <a href="chef-register.html" class="btn btn-light rounded-pill px-4">
+                            <i class="fas fa-arrow-right"></i> Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">What Our Community Says</h2>
+                <p class="lead text-muted">Real experiences from our users</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="testimonial-card p-4 bg-white rounded-3 shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-3">"The food quality is amazing! It's just like home-cooked meals. Highly recommended!"</p>
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-sm bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3">
+                                AK
+                            </div>
+                            <div>
+                                <p class="mb-0 fw-bold">Akshay Kumar</p>
+                                <small class="text-muted">Food Lover</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="testimonial-card p-4 bg-white rounded-3 shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-3">"As a chef, this platform changed my life. I now earn money doing what I love!"</p>
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-sm bg-success text-white rounded-circle d-flex align-items-center justify-content-center me-3">
+                                PJ
+                            </div>
+                            <div>
+                                <p class="mb-0 fw-bold">Priya Joshi</p>
+                                <small class="text-muted">Home Chef</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="testimonial-card p-4 bg-white rounded-3 shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-3">"Best platform to support local talent. Delivery is fast and food is fresh!"</p>
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-sm bg-warning text-dark rounded-circle d-flex align-items-center justify-content-center me-3">
+                                RM
+                            </div>
+                            <div>
+                                <p class="mb-0 fw-bold">Raj Malhotra</p>
+                                <small class="text-muted">Regular Customer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3">About Us</h6>
+                    <p class="small text-muted">Connecting passionate home chefs with hungry customers through technology.</p>
+                </div>
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-muted text-decoration-none">Home</a></li>
+                        <li><a href="#features" class="text-muted text-decoration-none">Features</a></li>
+                        <li><a href="register.html" class="text-muted text-decoration-none">Register</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3">For Chefs</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="chef-register.html" class="text-muted text-decoration-none">Become a Chef</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">How to Sell</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="social-links">
+                        <a href="#" class="text-muted me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-muted"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="small mb-0">&copy; 2026 HomeChef Connect. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small><a href="#" class="text-muted text-decoration-none">Privacy</a> • 
+                    <a href="#" class="text-muted text-decoration-none">Terms</a> • 
+                    <a href="#" class="text-muted text-decoration-none">Contact</a></small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        // Check if user is logged in and update navbar
+        document.addEventListener('DOMContentLoaded', () => {
+            const token = localStorage.getItem('token');
+            const userType = localStorage.getItem('userType');
+            
+            if (token) {
+                document.getElementById('loginBtn').style.display = 'none';
+                document.getElementById('logoutBtn').style.display = 'inline-block';
+                
+                if (userType === 'user') {
+                    document.getElementById('userNavItem').style.display = 'block';
+                    document.getElementById('userOrdersNav').style.display = 'block';
+                } else if (userType === 'chef') {
+                    document.getElementById('chefNavItem').style.display = 'block';
+                } else if (userType === 'admin') {
+                    document.getElementById('adminNavItem').style.display = 'block';
+                }
+            } else {
+                document.getElementById('loginBtn').style.display = 'inline-block';
+                document.getElementById('logoutBtn').style.display = 'none';
+            }
+
+            // Animate stats counters
+            animateCounters();
+        });
+
+        // Animate number counters
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => {
+                const target = parseInt(counter.dataset.count);
+                let current = 0;
+                const increment = target / 50;
+
+                const updateCount = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current).toLocaleString();
+                        requestAnimationFrame(updateCount);
+                    } else {
+                        counter.textContent = target.toLocaleString();
+                    }
+                };
+
+                updateCount();
+            });
+        }
+    </script>
+</body>
+</html>

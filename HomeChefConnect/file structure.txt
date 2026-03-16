@@ -1,0 +1,57 @@
+homechef-connect/
+├── backend/
+│   ├── models/
+│   │   ├── User.js  -done
+│   │   ├── Chef.js  -done
+│   │   ├── FoodItem.js  -done
+│   │   └── Order.js  -done
+│   ├── routes/
+│   │   ├── auth.js  -done
+│   │   ├── chef.js  -done
+│   │   ├── foodItems.js  -done
+│   │   ├── orders.js  -done
+│   │   └── admin.js  -done
+│   ├── middleware/
+│   │   ├── auth.js  -done
+│   │   └── adminCheck.js  -done
+│   ├── controllers/
+│   │   ├── authController.js  -done
+│   │   ├── chefController.js  -done
+│   │   ├── foodController.js  -done
+│   │   ├── orderController.js  -done
+│   │   └── adminController.js  -done
+│   ├── config/
+│   │   └── db.js   -done
+│   ├── server.js   -done
+│   ├── .env       -done
+│   └── package.json   -done
+        seed-data.js  -done
+└── frontend/
+    ├── index.html  -done
+    ├── login.html  -done
+    ├── register.html  -done
+    ├── chef-register.html  -done
+    ├── dashboard.html  -done
+    ├── food-listing.html  -done
+    ├── order-history.html  -done
+    ├── admin-dashboard.html  -done
+    ├── css/
+    │   └── style.css  -done
+    ├── js/
+    |   |-- animations.js  -done
+    │   ├── auth.js  -done
+    │   ├── dashboard.js  -done
+    │   ├── foodListing.js  -done
+    │   ├── orders.js  -done
+    │   ├── admin.js  -done
+    │   └── api.js  -done
+    └── images/
+        └── (placeholder for images)
+
+        Email: customer@example.com Password: password123
+
+        chef accounts:
+        Email: priya@example.com | Chef: Priya's North Indian Kitchen Email: rajesh@example.com | Chef: Rajesh's South Indian Delights Email: neha@example.com | Chef: Neha Chinese Kitchen Email: marco@example.com | Chef: Marco's Italian Kitchen Email: sunita@example.com | Chef: Sunita's Fusion Kitchen
+        Password: chef123 (for all chefs)
+
+        Email: admin@example.com Password: admin123
